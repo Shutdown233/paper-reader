@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Paper reader",
+    "description": "Read PDFs in the right sidebar with their original layout, then highlight passages, keep notes, or send a passage to the conversation.",
+    "detail": "docs/DETAIL.md"
+  }
+}
